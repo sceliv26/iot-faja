@@ -226,14 +226,14 @@
 
     // Configuración de tu proyecto (la que te dio Firebase)
     const firebaseConfig = {
-      apiKey: "AIzaSyAs8Prx_5j7QEr8c1RVSfQ8g3DnOKroCQ4",
-      authDomain: "faja-transportadora-a1b1a.firebaseapp.com",
-      databaseURL: "https://faja-transportadora-a1b1a-default-rtdb.firebaseio.com",
-      projectId: "faja-transportadora-a1b1a",
-      storageBucket: "faja-transportadora-a1b1a.firebasestorage.app",
-      messagingSenderId: "583991560948",
-      appId: "1:583991560948:web:a844b29c050f6cc46daca1",
-      measurementId: "G-1G10364VD1",
+      apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+      authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+      databaseURL: import.meta.env.VITE_FIREBASE_DATABASE_URL,
+      projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+      storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+      messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+      appId: import.meta.env.VITE_FIREBASE_APP_ID,
+      measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
     };
 
     // Inicializar Firebase
